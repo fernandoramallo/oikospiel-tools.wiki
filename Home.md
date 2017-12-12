@@ -1,1 +1,1 @@
-![](https://raw.githubusercontent.com/fernnadoramallo/oikospiel-tools/wiki/img/oikospiel1.png)
+![](https://raw.githubusercontent.com/wiki/fernandoramallo/oikospiel-tools/img/oikospiel1.png)
