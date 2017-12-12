@@ -1,1 +1,1 @@
-Welcome to the oikospiel-tools wiki!
+![](https://raw.githubusercontent.com/fernnadoramallo/oikospiel-tools/wiki/img/oikospiel1.png)
