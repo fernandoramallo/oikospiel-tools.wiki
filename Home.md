@@ -20,5 +20,5 @@ The core part of this package is the **Trigger** component, you can add to an ob
 In the trigger component's interface you choose ***When*** the trigger is activated (e.g. when the player touches it, when the scene loads), and which ***Actions*** are performed when the trigger is activated (e.g. play a sound, activate an object).
 ![](https://raw.githubusercontent.com/wiki/fernandoramallo/oikospiel-tools/img/trigger_when.png)
 
-The most powerful ***Action*** is **change a value**. This lets you point to **any object in your scene**, choose **any value in any of its components** and change that value to the one you want, across a certain time. For example "When the user presses the mouse, change the field of view of the camera across 5 seconds".
+The most powerful ***Action*** is **change a value**. This lets you point to **any object in your scene**, choose **any value in any of its components** and change that value to the one you want, across a certain time. For example "When the user presses the mouse, change the camera's field of view." You can also set a ***Duration*** so the change happens gradually, and use a curve to make custom easing. 
 ![](https://raw.githubusercontent.com/wiki/fernandoramallo/oikospiel-tools/img/trigger_changevalue.png)
