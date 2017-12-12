@@ -1,1 +1,24 @@
 ![](https://raw.githubusercontent.com/wiki/fernandoramallo/oikospiel-tools/img/oikospiel1.png)
+
+## Oikospiel Tools
+Playful tools for playful making!
+
+## How to use
+
+This package includes components for Unity 5.5+ that let you create complex interactions with a visual interface, no programming required.
+
+### _SCENE prefab
+
+To start, drop the _SCENE prefab in OikOS Tools/Prefabs into your scene. This will add a first/third person character that can walk around your scene, and set everything up so you can use the trigger components.
+
+### Trigger
+
+The core part of this package is the **Trigger** component, you can add to an object using the Add Component menu. This lets you change things in the game based on certain conditions, using the Unity editor interface to set everything up.
+
+![](https://raw.githubusercontent.com/wiki/fernandoramallo/oikospiel-tools/img/trigger.png)
+
+In the trigger component's interface you choose ***When*** the trigger is activated (e.g. when the player touches it, when the scene loads), and which ***Actions*** are performed when the trigger is activated (e.g. play a sound, activate an object).
+![](https://raw.githubusercontent.com/wiki/fernandoramallo/oikospiel-tools/img/trigger_when.png)
+
+The most powerful ***Action*** is **change a value**. This lets you point to **any object in your scene**, choose **any value in any of its components** and change that value to the one you want, across a certain time. For example "When the user presses the mouse, change the field of view of the camera across 5 seconds".
+![](https://raw.githubusercontent.com/wiki/fernandoramallo/oikospiel-tools/img/trigger_changevalue.png)
