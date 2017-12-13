@@ -3,6 +3,10 @@
 ## Oikospiel Tools
 Playful tools for playful making!
 
+## Demo
+
+Play a [web demo here](https://s3.amazonaws.com/fernandoramallo.public/Oikos/oikostools/tutorial/index.html).
+
 ## How to use
 
 This package includes components for Unity 5.5+ that let you create complex interactions with a visual interface, no programming required.
