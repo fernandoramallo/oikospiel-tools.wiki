@@ -26,3 +26,12 @@ In the trigger component's interface you choose ***When*** the trigger is activa
 
 The most powerful ***Action*** is **change a value**. This lets you point to **any object in your scene**, choose **any value in any of its components** and change that value to the one you want, across a certain time. For example "When the user presses the mouse, change the camera's field of view." You can also set a ***Duration*** so the change happens gradually, and use a curve to make custom easing. 
 ![](https://raw.githubusercontent.com/wiki/fernandoramallo/oikospiel-tools/img/trigger_changevalue.png)
+
+## Make a whole game
+
+1. In the Build Settings, set up the "Title Screen" scene as the first one to start the game there.
+1. Open the "Title Screen" scene and set up the **Main Menu** component's first scene to the first scene in your game.
+1. Have your first scene have the _SCENE prefab and a Trigger that links to the next scene.
+1. Make a few scenes!
+
+Your game will now have a Title screen, a Pause menu, the players' progress will be saved and you can send your game to festivals and become indie-famous!
